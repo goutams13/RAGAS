@@ -1,1 +1,1 @@
-Implemented RAGAS to evaluate RAG based QA system
+Implementing RAGAS to evaluate RAG based QA system
